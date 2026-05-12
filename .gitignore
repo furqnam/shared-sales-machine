@@ -1,0 +1,8 @@
+.env
+.env.local
+node_modules/
+data/scraped/
+data/wwebjs_auth/
+data/wwebjs_cache/
+*.log
+.DS_Store
